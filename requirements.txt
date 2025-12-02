@@ -1,0 +1,12 @@
+numpy
+torch
+transformers
+google-generativeai>=0.3.0
+faiss-cpu
+fastapi
+uvicorn
+PyPDF2
+openai
+streamlit
+requests
+pytest
